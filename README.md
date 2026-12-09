@@ -1,3 +1,5 @@
+> **This repository has moved to Metropolia's GitLab and is archived.** Development continues at https://gitlab.metropolia.fi/spine/SPINE-core. This copy is read-only and no longer updated.
+
 # SPINE - Stream Processing Infrastructure for Nested Environments
 
 **Engine for Digital Twins** - A modular, event-driven platform for real-time sensor data integration and stream processing in smart environments.
